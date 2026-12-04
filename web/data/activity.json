@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T07:48:52.42116198Z",
+  "generatedAt": "2026-12-04T08:02:36.802754878Z",
   "users": {
     "0x5t4l1n": {
       "login": "0x5t4l1n",
@@ -20,18 +20,18 @@
           "size": 71
         },
         {
-          "name": "hunting",
-          "stars": 5,
-          "language": "Python",
-          "releases": 0,
-          "size": 317
-        },
-        {
           "name": "0x5t4l1n",
           "stars": 0,
           "language": "",
           "releases": 0,
-          "size": 193
+          "size": 227
+        },
+        {
+          "name": "evergreen",
+          "stars": 0,
+          "language": "Go",
+          "releases": 0,
+          "size": 3231
         },
         {
           "name": ".github",
@@ -39,13 +39,6 @@
           "language": "",
           "releases": 0,
           "size": 0
-        },
-        {
-          "name": "evergreen",
-          "stars": 0,
-          "language": "Go",
-          "releases": 0,
-          "size": 3230
         },
         {
           "name": "MysticFlow",
@@ -182,8 +175,8 @@
         }
       ],
       "commits": 0,
-      "pullRequests": 540,
-      "stars": 44,
+      "pullRequests": 561,
+      "stars": 39,
       "releases": 1,
       "contributions": 100
     }
