@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T08:02:36.802754878Z",
+  "generatedAt": "2026-12-04T20:59:09.208478222Z",
   "users": {
     "0x5t4l1n": {
       "login": "0x5t4l1n",
@@ -20,18 +20,18 @@
           "size": 71
         },
         {
+          "name": "evergreen",
+          "stars": 0,
+          "language": "Go",
+          "releases": 1,
+          "size": 3232
+        },
+        {
           "name": "0x5t4l1n",
           "stars": 0,
           "language": "",
           "releases": 0,
           "size": 227
-        },
-        {
-          "name": "evergreen",
-          "stars": 0,
-          "language": "Go",
-          "releases": 0,
-          "size": 3231
         },
         {
           "name": ".github",
@@ -177,7 +177,7 @@
       "commits": 0,
       "pullRequests": 561,
       "stars": 39,
-      "releases": 1,
+      "releases": 2,
       "contributions": 100
     }
   }
