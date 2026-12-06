@@ -48,6 +48,16 @@ make serve          # builds dist/ and serves http://127.0.0.1:8080/
 | `make smoke` | Headless-browser smoke test |
 | `make clean` | Remove build output |
 
+## Run from GitHub Container Registry
+
+The [Evergreen container image](https://github.com/0x5t4l1n/evergreen/pkgs/container/evergreen) serves the built site on port 8080. With access to the package, run:
+
+```bash
+docker run --rm -p 127.0.0.1:8080:8080 ghcr.io/0x5t4l1n/evergreen:latest
+```
+
+Open [http://127.0.0.1:8080/](http://127.0.0.1:8080/). The workflow publishes `latest` and a full commit SHA tag after testing the build and checking that the container serves WebAssembly.
+
 ## Controls
 
 | Input | Action |
