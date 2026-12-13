@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T04:40:05.154696081Z",
+  "generatedAt": "2026-12-13T21:55:45.115556878Z",
   "users": {
     "0x5t4l1n": {
       "login": "0x5t4l1n",
@@ -15,9 +15,9 @@
         {
           "name": "AURHub",
           "stars": 20,
-          "language": "JavaScript",
+          "language": "Python",
           "releases": 1,
-          "size": 3031
+          "size": 3269
         },
         {
           "name": "CVE",
@@ -31,7 +31,7 @@
           "stars": 0,
           "language": "Go",
           "releases": 1,
-          "size": 3247
+          "size": 3248
         },
         {
           "name": "Attackgraph",
@@ -44,7 +44,7 @@
           "name": "YaliOS",
           "stars": 0,
           "language": "Rust",
-          "releases": 2,
+          "releases": 0,
           "size": 58
         },
         {
@@ -182,9 +182,9 @@
         }
       ],
       "commits": 0,
-      "pullRequests": 742,
+      "pullRequests": 923,
       "stars": 88,
-      "releases": 8,
+      "releases": 6,
       "contributions": 100
     }
   }
