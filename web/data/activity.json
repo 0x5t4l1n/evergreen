@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T13:26:10.064470314Z",
+  "generatedAt": "2026-12-17T22:14:46.914727577Z",
   "users": {
     "0x5t4l1n": {
       "login": "0x5t4l1n",
@@ -31,7 +31,7 @@
           "stars": 0,
           "language": "Go",
           "releases": 1,
-          "size": 3255
+          "size": 3256
         },
         {
           "name": "Attackgraph",
