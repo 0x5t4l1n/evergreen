@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T05:37:08.354676606Z",
+  "generatedAt": "2026-12-18T12:59:37.391827332Z",
   "users": {
     "0x5t4l1n": {
       "login": "0x5t4l1n",
@@ -27,11 +27,18 @@
           "size": 81
         },
         {
+          "name": "CVE-2026-150447",
+          "stars": 0,
+          "language": "JavaScript",
+          "releases": 0,
+          "size": 0
+        },
+        {
           "name": "evergreen",
           "stars": 0,
           "language": "Go",
           "releases": 1,
-          "size": 3257
+          "size": 3258
         },
         {
           "name": "Attackgraph",
