@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T12:59:37.391827332Z",
+  "generatedAt": "2026-12-18T22:10:39.606446398Z",
   "users": {
     "0x5t4l1n": {
       "login": "0x5t4l1n",
@@ -9,78 +9,309 @@
           "name": "KERNVIGIL",
           "stars": 49,
           "language": "TypeScript",
-          "releases": 3,
-          "size": 71732
+          "releases": 4,
+          "size": 71805
         },
         {
           "name": "AURHub",
           "stars": 20,
           "language": "Python",
           "releases": 1,
-          "size": 3272
+          "size": 3275
         },
         {
           "name": "CVE",
           "stars": 19,
           "language": "Python",
           "releases": 0,
-          "size": 81
+          "size": 224
+        },
+        {
+          "name": "hunting",
+          "stars": 5,
+          "language": "Python",
+          "releases": 0,
+          "size": 322
+        },
+        {
+          "name": "NexTOR_IP_CHANGER",
+          "stars": 2,
+          "language": "Python",
+          "releases": 1,
+          "size": 122
+        },
+        {
+          "name": "BURP-AI",
+          "stars": 1,
+          "language": "Python",
+          "releases": 1,
+          "size": 117
+        },
+        {
+          "name": "HAST-CMS",
+          "stars": 1,
+          "language": "Astro",
+          "releases": 1,
+          "size": 5741
+        },
+        {
+          "name": "mac_changer",
+          "stars": 1,
+          "language": "Shell",
+          "releases": 0,
+          "size": 20
+        },
+        {
+          "name": "drivers-sleepalert-alarm",
+          "stars": 1,
+          "language": "Python",
+          "releases": 0,
+          "size": 30782
+        },
+        {
+          "name": "Stalin.github.io",
+          "stars": 1,
+          "language": "TypeScript",
+          "releases": 0,
+          "size": 69
+        },
+        {
+          "name": "CVE-2026-9506",
+          "stars": 0,
+          "language": "PHP",
+          "releases": 0,
+          "size": 10
+        },
+        {
+          "name": "CVE-2026-59924",
+          "stars": 0,
+          "language": "Python",
+          "releases": 0,
+          "size": 5
+        },
+        {
+          "name": "CVE-2026-55062",
+          "stars": 0,
+          "language": "",
+          "releases": 0,
+          "size": 3
+        },
+        {
+          "name": "CVE-2026-55061",
+          "stars": 0,
+          "language": "",
+          "releases": 0,
+          "size": 3
+        },
+        {
+          "name": "CVE-2026-45152",
+          "stars": 0,
+          "language": "",
+          "releases": 0,
+          "size": 3
+        },
+        {
+          "name": "CVE-2026-42290",
+          "stars": 0,
+          "language": "Shell",
+          "releases": 0,
+          "size": 4
+        },
+        {
+          "name": "CVE-2026-41039",
+          "stars": 0,
+          "language": "",
+          "releases": 0,
+          "size": 3
+        },
+        {
+          "name": "CVE-2026-41037",
+          "stars": 0,
+          "language": "Python",
+          "releases": 0,
+          "size": 5
+        },
+        {
+          "name": "CVE-2026-30081",
+          "stars": 0,
+          "language": "",
+          "releases": 0,
+          "size": 3
+        },
+        {
+          "name": "CVE-2026-29905",
+          "stars": 0,
+          "language": "Python",
+          "releases": 0,
+          "size": 4
+        },
+        {
+          "name": "CVE-2026-19412",
+          "stars": 0,
+          "language": "",
+          "releases": 0,
+          "size": 3
         },
         {
           "name": "CVE-2026-150447",
           "stars": 0,
           "language": "JavaScript",
           "releases": 0,
-          "size": 0
+          "size": 118
         },
         {
-          "name": "evergreen",
-          "stars": 0,
-          "language": "Go",
-          "releases": 1,
-          "size": 3258
-        },
-        {
-          "name": "Attackgraph",
+          "name": "CVE-2026-117425",
           "stars": 0,
           "language": "Python",
           "releases": 0,
-          "size": 4911
+          "size": 7
         },
         {
-          "name": "YaliOS",
+          "name": "CVEDocs",
           "stars": 0,
-          "language": "Rust",
+          "language": "JavaScript",
           "releases": 0,
-          "size": 58
-        },
-        {
-          "name": "0x5t4l1n",
-          "stars": 0,
-          "language": "",
-          "releases": 0,
-          "size": 239
+          "size": 300
         },
         {
           "name": "USBGuard-MCP",
           "stars": 0,
           "language": "Python",
           "releases": 0,
-          "size": 1951
+          "size": 2469
         },
         {
-          "name": ".github",
+          "name": "usbguard-mcp-docs",
+          "stars": 0,
+          "language": "Python",
+          "releases": 0,
+          "size": 7
+        },
+        {
+          "name": "ExecuTrace",
+          "stars": 0,
+          "language": "Python",
+          "releases": 0,
+          "size": 243
+        },
+        {
+          "name": "aurhub-docs",
           "stars": 0,
           "language": "",
           "releases": 0,
-          "size": 0
+          "size": 15
         },
         {
-          "name": "MysticFlow",
+          "name": "YaliOS",
+          "stars": 0,
+          "language": "Rust",
+          "releases": 0,
+          "size": 119
+        },
+        {
+          "name": "openlearnx-docs",
+          "stars": 0,
+          "language": "",
+          "releases": 0,
+          "size": 20
+        },
+        {
+          "name": "Face_rec",
+          "stars": 0,
+          "language": "Jupyter Notebook",
+          "releases": 0,
+          "size": 12352
+        },
+        {
+          "name": "monitor",
+          "stars": 0,
+          "language": "Python",
+          "releases": 0,
+          "size": 30
+        },
+        {
+          "name": "AIBreachalert",
+          "stars": 0,
+          "language": "HTML",
+          "releases": 0,
+          "size": 1013
+        },
+        {
+          "name": "SecurechatETH",
+          "stars": 0,
+          "language": "HTML",
+          "releases": 0,
+          "size": 959
+        },
+        {
+          "name": "Nex",
+          "stars": 0,
+          "language": "HTML",
+          "releases": 0,
+          "size": 4296
+        },
+        {
+          "name": "Simple-Python-Firewall-Using-Scapy",
+          "stars": 0,
+          "language": "Python",
+          "releases": 0,
+          "size": 15
+        },
+        {
+          "name": "Attackgraph",
+          "stars": 0,
+          "language": "Python",
+          "releases": 0,
+          "size": 4927
+        },
+        {
+          "name": "evergreen",
           "stars": 0,
           "language": "Go",
           "releases": 0,
-          "size": 1267
+          "size": 3262
+        },
+        {
+          "name": "SOC",
+          "stars": 0,
+          "language": "Python",
+          "releases": 0,
+          "size": 36
+        },
+        {
+          "name": "poc",
+          "stars": 0,
+          "language": "Python",
+          "releases": 0,
+          "size": 2854
+        },
+        {
+          "name": "scripts",
+          "stars": 0,
+          "language": "PHP",
+          "releases": 0,
+          "size": 21
+        },
+        {
+          "name": "takeover",
+          "stars": 0,
+          "language": "HTML",
+          "releases": 0,
+          "size": 4
+        },
+        {
+          "name": "mkdocs-fix",
+          "stars": 0,
+          "language": "Python",
+          "releases": 0,
+          "size": 10
+        },
+        {
+          "name": "alpineflow",
+          "stars": 0,
+          "language": "Go",
+          "releases": 0,
+          "size": 192
         },
         {
           "name": "alpineflow-action",
@@ -90,109 +321,158 @@
           "size": 2
         },
         {
-          "name": "alpineflow",
+          "name": "MysticFlow",
           "stars": 0,
           "language": "Go",
           "releases": 0,
-          "size": 191
+          "size": 1268
         },
         {
-          "name": "CVE-2026-9506",
-          "stars": 0,
-          "language": "PHP",
-          "releases": 0,
-          "size": 9
-        },
-        {
-          "name": "CVE-2026-19412",
-          "stars": 0,
-          "language": "",
-          "releases": 0,
-          "size": 2
-        },
-        {
-          "name": "CVE-2026-30081",
+          "name": ".github",
           "stars": 0,
           "language": "",
           "releases": 0,
           "size": 1
         },
         {
-          "name": "CVE-2026-41039",
+          "name": "0x5t4l1n",
           "stars": 0,
           "language": "",
           "releases": 0,
-          "size": 2
+          "size": 240
         },
         {
-          "name": "CVE-2026-41037",
+          "name": "fork-archive",
           "stars": 0,
           "language": "Python",
           "releases": 0,
-          "size": 3
+          "size": 13
         },
         {
-          "name": "CVE-2026-29905",
+          "name": "OS",
           "stars": 0,
-          "language": "Python",
+          "language": "Shell",
           "releases": 0,
-          "size": 3
+          "size": 2925
         },
         {
-          "name": "CVE-2026-55062",
+          "name": "test",
           "stars": 0,
-          "language": "",
+          "language": "CSS",
           "releases": 0,
-          "size": 1
+          "size": 19
         },
         {
-          "name": "CVE-2026-55061",
+          "name": "Blog",
           "stars": 0,
-          "language": "",
+          "language": "HTML",
           "releases": 0,
-          "size": 2
+          "size": 6155
         },
         {
-          "name": "CVE-2026-45152",
-          "stars": 0,
-          "language": "",
-          "releases": 0,
-          "size": 2
-        },
-        {
-          "name": "CVE-2026-42290",
+          "name": "AurHub-mirror",
           "stars": 0,
           "language": "Shell",
           "releases": 0,
           "size": 3
         },
         {
-          "name": "CVE-2026-59924",
+          "name": "webhook",
           "stars": 0,
-          "language": "Python",
+          "language": "JavaScript",
           "releases": 0,
-          "size": 3
+          "size": 72
         },
         {
-          "name": "CVE-2026-117425",
+          "name": "VULNERABILITY-SCANNING-TOOL",
           "stars": 0,
-          "language": "Python",
+          "language": "PowerShell",
           "releases": 0,
-          "size": 5
+          "size": 35
         },
         {
-          "name": "mkdocs-fix",
+          "name": "BruteForce",
           "stars": 0,
           "language": "Python",
           "releases": 0,
-          "size": 9
+          "size": 28
+        },
+        {
+          "name": "Ztor",
+          "stars": 0,
+          "language": "Makefile",
+          "releases": 0,
+          "size": 153782
+        },
+        {
+          "name": "ai-eye-disease-detection",
+          "stars": 0,
+          "language": "Jupyter Notebook",
+          "releases": 0,
+          "size": 823
+        },
+        {
+          "name": "ZeroX",
+          "stars": 0,
+          "language": "Python",
+          "releases": 0,
+          "size": 26
+        },
+        {
+          "name": "SJIT-SICYS",
+          "stars": 0,
+          "language": "TypeScript",
+          "releases": 0,
+          "size": 27471
+        },
+        {
+          "name": "204",
+          "stars": 0,
+          "language": "HTML",
+          "releases": 0,
+          "size": 4658
+        },
+        {
+          "name": "monitorjs",
+          "stars": 0,
+          "language": "TypeScript",
+          "releases": 0,
+          "size": 110
+        },
+        {
+          "name": "BlazeTrail",
+          "stars": 0,
+          "language": "Jupyter Notebook",
+          "releases": 0,
+          "size": 9022
+        },
+        {
+          "name": "OverTheWire",
+          "stars": 0,
+          "language": "",
+          "releases": 0,
+          "size": 13
+        },
+        {
+          "name": "Ai-Basic-programes",
+          "stars": 0,
+          "language": "Jupyter Notebook",
+          "releases": 0,
+          "size": 610
+        },
+        {
+          "name": "password-strength-checker",
+          "stars": 0,
+          "language": "Python",
+          "releases": 0,
+          "size": 381
         }
       ],
       "commits": 0,
-      "pullRequests": 932,
-      "stars": 88,
-      "releases": 5,
-      "contributions": 100
+      "pullRequests": 917,
+      "stars": 100,
+      "releases": 8,
+      "contributions": 99
     }
   }
 }
