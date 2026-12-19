@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T22:10:39.606446398Z",
+  "generatedAt": "2026-12-19T05:27:20.696081694Z",
   "users": {
     "0x5t4l1n": {
       "login": "0x5t4l1n",
@@ -74,6 +74,27 @@
           "language": "TypeScript",
           "releases": 0,
           "size": 69
+        },
+        {
+          "name": "status",
+          "stars": 0,
+          "language": "JavaScript",
+          "releases": 0,
+          "size": 0
+        },
+        {
+          "name": "USBGuard-MCP",
+          "stars": 0,
+          "language": "Python",
+          "releases": 0,
+          "size": 2812
+        },
+        {
+          "name": "evergreen",
+          "stars": 0,
+          "language": "Go",
+          "releases": 0,
+          "size": 3263
         },
         {
           "name": "CVE-2026-9506",
@@ -174,13 +195,6 @@
           "size": 300
         },
         {
-          "name": "USBGuard-MCP",
-          "stars": 0,
-          "language": "Python",
-          "releases": 0,
-          "size": 2469
-        },
-        {
           "name": "usbguard-mcp-docs",
           "stars": 0,
           "language": "Python",
@@ -263,13 +277,6 @@
           "language": "Python",
           "releases": 0,
           "size": 4927
-        },
-        {
-          "name": "evergreen",
-          "stars": 0,
-          "language": "Go",
-          "releases": 0,
-          "size": 3262
         },
         {
           "name": "SOC",
